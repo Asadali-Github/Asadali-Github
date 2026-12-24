@@ -1,22 +1,27 @@
 ## Hi, I'm Asad Ali 👋
 
-MSc Data Science candidate at the **University of Essex** (graduating Oct 2026), focused on **agentic AI** — systems that plan, act, evaluate their own work, and remember what worked. Currently seeking **graduate Data Scientist / AI Engineer roles in the London area**.
+MSc Data Science graduate (Distinction, **University of Essex**, 2026). I build AI agents and I test whether they can be trusted, mostly by reading what they actually did and not only how they finished. I'm looking for **graduate Data Scientist, Data Analyst or AI Engineer roles in London, Essex or remote**.
 
-### What I'm building
+### Start here
 
-- [**Agent Memory for Long-Horizon LLM Agents**](https://github.com/Asadali-Github/agent-memory) — MSc dissertation: five memory designs compared under the same token budget, across 3,771 experiment records on the Essex HPC cluster with LongMemEval. The surprise: putting the same memories in chronological order mattered about as much as the memory design itself.
-- [**DataSpeak — agentic text-to-SQL**](https://github.com/Asadali-Github/IADS-Agentic-SQL-Agent) — 5-stage LLM agent that turns plain English into governed Oracle SQL, built in 48 hours at the IADS Agentic AI Hackathon and deployed on Oracle Cloud. **[▶ Try it live](https://iads-dataspeak.streamlit.app)**
-- [**Agentic Data Scientist**](https://github.com/Asadali-Github/agentic-data-scientist) — autonomous ML pipeline that profiles a dataset, plans its own workflow, trains and evaluates models, critiques its results, and remembers what worked (CE888). **[▶ Try it live](https://agentic-data-scientist.streamlit.app)**
-- [**London Cycle Rhythm**](https://github.com/Asadali-Github/london-cycle-demand) — two years of TfL cycle-hire demand, hour by hour: rain costs commuters 31% of their trips but leisure riders 51%, and a gradient-boosting forecast beats the seasonal baseline by 43% on a held-out quarter. **[▶ Open the dashboard](https://asadali-github.github.io/london-cycle-demand/)**
-- [**The Default Cut-Off**](https://github.com/Asadali-Github/credit-default-risk) — a credit-risk scorecard on 30,000 accounts, and the argument that goes with one: why 78% accuracy is worth nothing, why the protected attributes come out, and where the decision threshold belongs once you price the two mistakes. **[▶ Open the dashboard](https://asadali-github.github.io/credit-default-risk/)**
-- [**Lunar Lander — NN from scratch**](https://github.com/Asadali-Github/lunar-lander-neural-network) — a 2-6-2 MLP with hand-written backpropagation (pure Python, no numpy), trained on 101k frames of my own gameplay to land the CE889 lander autonomously.
+- [**FinGuard-Eval**](https://github.com/Asadali-Github/finguard-eval): do AI banking agents know when *not* to move money? 150 simulated UK banking cases, six models, 1,350 scored runs, built on the UK AI Security Institute's Inspect AI. Money moved without permission in 7 of 900 baseline runs. On three models a policy gate took that from 7 to 0 in 450 paired runs (too few failures for a significant result per model), but in 3 of the 9 cases it blocked, the agent still told the human reviewer that the refund had been paid. **[▶ Read the paper](https://github.com/Asadali-Github/finguard-eval/blob/master/paper/main.pdf)**
+- [**QC-Trace**](https://github.com/Asadali-Github/qc-trace): can an AI agent sign off lab quality control in the right order? 18 tasks, 8 models, 432 graded runs, built solo for the micro1 Eval Hackathon. A check of the final result alone passed 93 runs that broke the lab's written procedure. My action-log checker caught all 93. It draws on my own years as a lab assistant.
+- [**What Should an Agent Remember?**](https://github.com/Asadali-Github/agent-memory): my MSc dissertation. Five memory designs for AI agents compared under the same token budget, across 3,771 experiment records on the Essex HPC cluster. Putting the same memories in date order lifted one design from 84% to 97% success, about as much as changing the design itself.
+
+### More projects
+
+- [**DataSpeak**](https://github.com/Asadali-Github/IADS-Agentic-SQL-Agent): turns plain English into safe, read-only SQL. Built by a team of six at the IADS Agentic AI Hackathon. **[▶ Try it live](https://iads-dataspeak.streamlit.app)**
+- [**Agentic Data Scientist**](https://github.com/Asadali-Github/agentic-data-scientist): profiles a dataset, plans its own workflow, trains models and reviews its own results. **[▶ Try it live](https://agentic-data-scientist.streamlit.app)**
+- [**London Cycle Rhythm**](https://github.com/Asadali-Github/london-cycle-demand): two years of TfL cycle-hire data. Rain cuts commuter trips by 31% and leisure trips by 51%, and the forecast beats the seasonal baseline by 43% on a held-out quarter. **[▶ Open the dashboard](https://asadali-github.github.io/london-cycle-demand/)**
+- [**The Default Cut-Off**](https://github.com/Asadali-Github/credit-default-risk): a credit-risk scorecard on 30,000 accounts. Pricing the two kinds of mistake moved the cut-off from 0.50 to 0.17 and lowered the cost per 1,000 applications by 25%. **[▶ Open the dashboard](https://asadali-github.github.io/credit-default-risk/)**
+- [**Lunar Lander**](https://github.com/Asadali-Github/lunar-lander-neural-network): a small neural network written from scratch in pure Python, trained on 101k frames of my own gameplay.
 
 ### Toolbox
 
-`Python` · `SQL` · `pandas` · `NumPy` · `scikit-learn` · `LLM agents` · `Oracle Cloud` · `Streamlit` · `Docker` · `Git`
+`Python` · `SQL` · `pandas` · `NumPy` · `scikit-learn` · `Inspect AI` · `LLM evaluation` · `pytest` · `Streamlit` · `Docker` · `Git`
 
 ### Beyond the keyboard
 
-Assistant Manager at Burger King (Brentwood) — years of leading shifts, hitting targets, and explaining complicated things simply. It turns out running a kitchen at Saturday-lunch peak is excellent training for debugging production incidents.
+Assistant Manager at Burger King, Brentwood, since 2021. I use sales, labour and guest-satisfaction figures to set staffing, and I've learned a lot about staying calm at Saturday lunch.
 
 📫 [LinkedIn](https://www.linkedin.com/in/asad-ali-2a3210177) · asadcheema2018@gmail.com
