@@ -8,6 +8,8 @@ MSc Data Science graduate (Distinction, **University of Essex**, 2026). I build 
 - [**QC-Trace**](https://github.com/Asadali-Github/qc-trace): can an AI agent sign off lab quality control in the right order? 18 tasks, 8 models, 432 graded runs, built solo for the micro1 Eval Hackathon. A check of the final result alone passed 93 runs that broke the lab's written procedure. My action-log checker caught all 93. It draws on my own years as a lab assistant.
 - [**What Should an Agent Remember?**](https://github.com/Asadali-Github/agent-memory): my MSc dissertation. Five memory designs for AI agents compared under the same token budget, across 3,771 experiment records on the Essex HPC cluster. Putting the same memories in date order lifted one design from 84% to 97% success, about as much as changing the design itself.
 
+- [**ShiftGuard**](https://github.com/Asadali-Github/shiftguard): which card payments should be approved, blocked or sent to an analyst, when analysts can check only 5% of them? Built on 590,540 real transactions and tested on the last 27 days, which the model never saw. The review policy cost $99,640 less than one tuned score cut-off (95% CI $79,148 to $121,266, using assumed costs). The fancier calibration I had planned as the main test made no difference, and the write-up says so.
+
 ### More projects
 
 - [**DataSpeak**](https://github.com/Asadali-Github/IADS-Agentic-SQL-Agent): turns plain English into safe, read-only SQL. Built by a team of six at the IADS Agentic AI Hackathon. **[▶ Try it live](https://iads-dataspeak.streamlit.app)**
